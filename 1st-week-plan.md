@@ -3,8 +3,8 @@
 2. work with git intgrated
 
 ## learn
-visual studio code 
-git
+* visual studio code 
+* git
 
 ## Do
 1. create app skeleton and put it in git (typescript  or java script ?)
