@@ -1,0 +1,1 @@
+write html page that display list of Gigs using mock data (as shown in angularjs tutorial.)
