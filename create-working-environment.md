@@ -7,4 +7,4 @@
 * git
 
 ## Do
-1. create app skeleton and put it in git in typescript
+create app skeleton and put it in git in typescript
